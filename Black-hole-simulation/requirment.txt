@@ -1,0 +1,6 @@
+numpy>=1.24
+moderngl>=5.8
+pygame>=2.5
+Pillow>=10.0
+imageio>=2.31
+imageio-ffmpeg>=0.4.9
