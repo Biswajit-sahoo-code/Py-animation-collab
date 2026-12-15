@@ -3,13 +3,9 @@
 Where Python Ideas Meet Collaboration.
 
 <p align="center">
-
   <a href="https://www.instagram.com/neutron.py/">
-
-    <img src="https://img.shields.io/badge/Instagram-@neutron.py-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-
+    <img src="https://img.shields.io/static/v1?label=Instagram&message=%40neutron.py&color=E4405F&style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-
 </p>
 
 📸 Instagram: "@neutron.py" (https://www.instagram.com/neutron.py/) ✨
